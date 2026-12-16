@@ -13,4 +13,3 @@ yarn start
 
 Open [localhost:3000](http://localhost:3000). Run `yarn build` to create a production build.
 
-Based on the [original project](https://github.com/sergioxnieto/be-my-valentine).
